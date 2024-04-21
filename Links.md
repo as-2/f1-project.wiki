@@ -1,0 +1,2 @@
+API with all the data: [link](https://openf1.org/?python#introduction)
+Basic setup: [link](https://www.digitalocean.com/community/tutorials/how-to-create-your-first-web-application-using-flask-and-python-3)
